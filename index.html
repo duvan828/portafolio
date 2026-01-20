@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio | Duvan Antonio Cardenas</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Barra de navegación -->
+    <nav class="navbar">
+        <div class="logo">DC.</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#perfil">Perfil</a></li>
+            <li><a href="#formacion">Formación</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- Sección Inicio -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <span class="subtitle">Hola, soy</span>
+            <h1>Duvan Antonio<br>Cardenas Mendoza</h1>
+            <p class="rol">Ingeniero de Sistemas en formación | Técnico en Redes</p>
+            <div class="cta-buttons">
+                <a href="#contacto" class="btn primary">Contáctame</a>
+                <a href="#" class="btn secondary"><i class="fas fa-download"></i> Descargar HV</a>
+            </div>
+        </div>
+        <div class="hero-img">
+            <!-- Usa tu foto real recortada aquí -->
+            <div class="img-container">
+                <img src="img/duvan.jpeg" alt="Duvan Cardenas" title="Foto extraída del PDF">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Perfil -->
+    <section id="perfil" class="section container">
+        <h2 class="section-title">Perfil Profesional</h2>
+        <div class="profile-grid">
+            <div class="profile-text">
+                <p>Soy una persona proactiva, organizada y orientada a resultados. Tengo capacidad para trabajar en equipo y adaptarme a diferentes entornos. Mi objetivo es contribuir al crecimiento de la empresa mediante la aplicación de mis habilidades en desarrollo web y administración de redes.</p>
+                
+                <div class="skills-container">
+                    <h3>Tecnologías</h3>
+                    <div class="skill-tag">HTML & CSS</div>
+                    <div class="skill-tag">Java</div>
+                    <div class="skill-tag">PHP / Laravel</div>
+                    <div class="skill-tag">Python</div>
+                    <div class="skill-tag">MySQL</div>
+                    <div class="skill-tag">Git / GitHub</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Formación -->
+    <section id="formacion" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Formación Académica</h2>
+            <div class="timeline">
+                <!-- Universidad -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Ingeniero de Sistemas</h3>
+                        <span class="date">2024</span>
+                        <p>Universidad de Córdoba</p>
+                    </div>
+                </div>
+                <!-- Técnico -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Técnico en Sistemas y Redes</h3>
+                        <span class="date">En curso</span>
+                        <p>Instituto Tecnológico San Agustín</p>
+                    </div>
+                </div>
+                <!-- Certificaciones -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>Certificaciones Cisco & SENA</h3>
+                        <p>• Network Technician Career Path (Cisco)</p>
+                        <p>• IT Essentials (Cisco)</p>
+                        <p>• Estructura Lenguaje C++ Nivel I (SENA)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="section container">
+        <h2 class="section-title">Contacto</h2>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <p>+57 324 614 5225</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <p>antoniocardenasmendoza5@gmail.com</p>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <p>Montería, Córdoba (Mz 38 Lt 17 Furatena)</p>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <input type="text" placeholder="Tu Nombre" required>
+                <input type="email" placeholder="Tu Email" required>
+                <textarea rows="5" placeholder="Mensaje" required></textarea>
+                <button type="submit" class="btn primary">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
